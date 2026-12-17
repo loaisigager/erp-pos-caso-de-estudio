@@ -26,16 +26,7 @@ Sistema hecho a medida para una carnicería y distribuidora de carnes en Nicarag
 
 ### 3. La base de datos: modelo, decisiones de diseño y una consulta · 44 s
 
-<!-- ARRASTRA AQUÍ: videos/salida/03_base_de_datos_es.mp4
-
 https://github.com/user-attachments/assets/e9548d8e-18b6-4b43-8718-f616206116d3
-
-
-
-https://github.com/user-attachments/assets/a6dd3522-59df-4cd3-9903-1422b5f58b65
-
- · cursor en la línea vacía de abajo -->
-
 
 [Archivo del video](media/videos/base_de_datos_es.mp4) · [English version](media/videos/base_de_datos_en.mp4)
 

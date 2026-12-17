@@ -26,8 +26,7 @@ A custom system used every day by a butcher shop and meat distributor in Nicarag
 
 ### 3. The database: data model, design decisions and a query · 44 s
 
-<!-- ARRASTRA AQUÍ: videos/salida/03_base_de_datos_en.mp4 · cursor en la línea vacía de abajo -->
-
+https://github.com/user-attachments/assets/a6dd3522-59df-4cd3-9903-1422b5f58b65
 
 [Video file](media/videos/base_de_datos_en.mp4) · [Versión en español](media/videos/base_de_datos_es.mp4)
 
