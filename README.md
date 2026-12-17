@@ -10,13 +10,40 @@ Sistema hecho a medida para una carnicería y distribuidora de carnes en Nicarag
 
 ## Videos
 
-| Video | Español | English |
-|---|---|---|
-| Recorrido: panel, analítica, punto de venta, inventario y kardex (46 s) | [ver](media/videos/erp_recorrido_es.mp4) | [watch](media/videos/erp_recorrido_en.mp4) |
-| IA dentro del ERP: chat de SQL, tabla dinámica, copiloto y resumen ejecutivo (1 min 55 s) | [ver](media/videos/erp_ia_es.mp4) | [watch](media/videos/erp_ia_en.mp4) |
-| La base de datos: modelo, decisiones de diseño y una consulta (44 s) | [ver](media/videos/base_de_datos_es.mp4) | [watch](media/videos/base_de_datos_en.mp4) |
-| Una venta de punta a punta, validada en psql: lotes FIFO y kardex (1 min 37 s) | [ver](media/videos/facturacion_es.mp4) | [watch](media/videos/facturacion_en.mp4) |
-| Ingreso de mercadería con flete, validado en psql: costo por línea, lotes y kardex (1 min 48 s) | [ver](media/videos/ingreso_compra_es.mp4) | [watch](media/videos/ingreso_compra_en.mp4) |
+### 1. Recorrido: panel, analítica, punto de venta, inventario y kardex · 46 s
+
+<!-- ARRASTRA AQUÍ: videos/salida/01_erp_es.mp4 · cursor en la línea vacía de abajo -->
+
+
+[Archivo del video](media/videos/erp_recorrido_es.mp4) · [English version](media/videos/erp_recorrido_en.mp4)
+
+### 2. IA dentro del ERP: chat de SQL, tabla dinámica, copiloto y resumen ejecutivo · 1 min 55 s
+
+<!-- ARRASTRA AQUÍ: videos/salida/04_erp_ia_es.mp4 · cursor en la línea vacía de abajo -->
+
+
+[Archivo del video](media/videos/erp_ia_es.mp4) · [English version](media/videos/erp_ia_en.mp4)
+
+### 3. La base de datos: modelo, decisiones de diseño y una consulta · 44 s
+
+<!-- ARRASTRA AQUÍ: videos/salida/03_base_de_datos_es.mp4 · cursor en la línea vacía de abajo -->
+
+
+[Archivo del video](media/videos/base_de_datos_es.mp4) · [English version](media/videos/base_de_datos_en.mp4)
+
+### 4. Una venta de punta a punta, validada en psql: lotes FIFO y kardex · 1 min 37 s
+
+<!-- ARRASTRA AQUÍ: videos/salida/05_facturacion_es.mp4 · cursor en la línea vacía de abajo -->
+
+
+[Archivo del video](media/videos/facturacion_es.mp4) · [English version](media/videos/facturacion_en.mp4)
+
+### 5. Ingreso de mercadería con flete, validado en psql: costo por línea, lotes y kardex · 1 min 48 s
+
+<!-- ARRASTRA AQUÍ: videos/salida/06_ingreso_compra_es.mp4 · cursor en la línea vacía de abajo -->
+
+
+[Archivo del video](media/videos/ingreso_compra_es.mp4) · [English version](media/videos/ingreso_compra_en.mp4)
 
 Los videos y las capturas muestran datos reales del negocio. Los nombres de los clientes están ocultos. La venta y la compra de los dos últimos videos se hicieron sobre una **copia** de la base, nunca sobre la de producción; la consola de psql muestra la salida real de las consultas.
 

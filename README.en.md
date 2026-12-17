@@ -10,13 +10,40 @@ A custom system used every day by a butcher shop and meat distributor in Nicarag
 
 ## Videos
 
-| Video | English | Español |
-|---|---|---|
-| Tour: dashboard, analytics, point of sale, inventory and kardex (46 s) | [watch](media/videos/erp_recorrido_en.mp4) | [ver](media/videos/erp_recorrido_es.mp4) |
-| AI inside the ERP: SQL chat, pivot table, copilot and executive summary (1 min 55 s) | [watch](media/videos/erp_ia_en.mp4) | [ver](media/videos/erp_ia_es.mp4) |
-| The database: data model, design decisions and a query (44 s) | [watch](media/videos/base_de_datos_en.mp4) | [ver](media/videos/base_de_datos_es.mp4) |
-| A sale from start to finish, checked in psql: FIFO lots and kardex (1 min 37 s) | [watch](media/videos/facturacion_en.mp4) | [ver](media/videos/facturacion_es.mp4) |
-| Receiving goods with freight, checked in psql: per-line cost, lots and kardex (1 min 48 s) | [watch](media/videos/ingreso_compra_en.mp4) | [ver](media/videos/ingreso_compra_es.mp4) |
+### 1. Tour: dashboard, analytics, point of sale, inventory and kardex · 46 s
+
+<!-- ARRASTRA AQUÍ: videos/salida/01_erp_en.mp4 · cursor en la línea vacía de abajo -->
+
+
+[Video file](media/videos/erp_recorrido_en.mp4) · [Versión en español](media/videos/erp_recorrido_es.mp4)
+
+### 2. AI inside the ERP: SQL chat, pivot table, copilot and executive summary · 1 min 55 s
+
+<!-- ARRASTRA AQUÍ: videos/salida/04_erp_ia_en.mp4 · cursor en la línea vacía de abajo -->
+
+
+[Video file](media/videos/erp_ia_en.mp4) · [Versión en español](media/videos/erp_ia_es.mp4)
+
+### 3. The database: data model, design decisions and a query · 44 s
+
+<!-- ARRASTRA AQUÍ: videos/salida/03_base_de_datos_en.mp4 · cursor en la línea vacía de abajo -->
+
+
+[Video file](media/videos/base_de_datos_en.mp4) · [Versión en español](media/videos/base_de_datos_es.mp4)
+
+### 4. A sale from start to finish, checked in psql: FIFO lots and kardex · 1 min 37 s
+
+<!-- ARRASTRA AQUÍ: videos/salida/05_facturacion_en.mp4 · cursor en la línea vacía de abajo -->
+
+
+[Video file](media/videos/facturacion_en.mp4) · [Versión en español](media/videos/facturacion_es.mp4)
+
+### 5. Receiving goods with freight, checked in psql: per-line cost, lots and kardex · 1 min 48 s
+
+<!-- ARRASTRA AQUÍ: videos/salida/06_ingreso_compra_en.mp4 · cursor en la línea vacía de abajo -->
+
+
+[Video file](media/videos/ingreso_compra_en.mp4) · [Versión en español](media/videos/ingreso_compra_es.mp4)
 
 The videos and screenshots show the business's real data. Customer names are hidden. The sale and purchase in the last two videos were made on a **copy** of the database, never on the live one; the psql console shows the queries' real output. The app's interface is in Spanish.
 
