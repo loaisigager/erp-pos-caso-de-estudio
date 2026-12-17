@@ -12,15 +12,13 @@ A custom system used every day by a butcher shop and meat distributor in Nicarag
 
 ### 1. Tour: dashboard, analytics, point of sale, inventory and kardex · 46 s
 
-<!-- ARRASTRA AQUÍ: videos/salida/01_erp_en.mp4 · cursor en la línea vacía de abajo -->
-
+https://github.com/user-attachments/assets/d3564feb-c1d2-4220-a01a-839d665c7d1a
 
 [Video file](media/videos/erp_recorrido_en.mp4) · [Versión en español](media/videos/erp_recorrido_es.mp4)
 
 ### 2. AI inside the ERP: SQL chat, pivot table, copilot and executive summary · 1 min 55 s
 
-<!-- ARRASTRA AQUÍ: videos/salida/04_erp_ia_en.mp4 · cursor en la línea vacía de abajo -->
-
+https://github.com/user-attachments/assets/4b33fade-ecec-4561-ab2a-a3d01e632b17
 
 [Video file](media/videos/erp_ia_en.mp4) · [Versión en español](media/videos/erp_ia_es.mp4)
 
@@ -32,15 +30,13 @@ https://github.com/user-attachments/assets/a6dd3522-59df-4cd3-9903-1422b5f58b65
 
 ### 4. A sale from start to finish, checked in psql: FIFO lots and kardex · 1 min 37 s
 
-<!-- ARRASTRA AQUÍ: videos/salida/05_facturacion_en.mp4 · cursor en la línea vacía de abajo -->
-
+https://github.com/user-attachments/assets/71326946-10bf-42db-84cd-d354cc571934
 
 [Video file](media/videos/facturacion_en.mp4) · [Versión en español](media/videos/facturacion_es.mp4)
 
 ### 5. Receiving goods with freight, checked in psql: per-line cost, lots and kardex · 1 min 48 s
 
-<!-- ARRASTRA AQUÍ: videos/salida/06_ingreso_compra_en.mp4 · cursor en la línea vacía de abajo -->
-
+https://github.com/user-attachments/assets/435f1a3a-a5b6-47cf-9fae-0692ff333d16
 
 [Video file](media/videos/ingreso_compra_en.mp4) · [Versión en español](media/videos/ingreso_compra_es.mp4)
 

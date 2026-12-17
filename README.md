@@ -12,15 +12,13 @@ Sistema hecho a medida para una carnicería y distribuidora de carnes en Nicarag
 
 ### 1. Recorrido: panel, analítica, punto de venta, inventario y kardex · 46 s
 
-<!-- ARRASTRA AQUÍ: videos/salida/01_erp_es.mp4 · cursor en la línea vacía de abajo -->
-
+https://github.com/user-attachments/assets/63090e9f-7fc6-4789-8782-b3a06c870e16
 
 [Archivo del video](media/videos/erp_recorrido_es.mp4) · [English version](media/videos/erp_recorrido_en.mp4)
 
 ### 2. IA dentro del ERP: chat de SQL, tabla dinámica, copiloto y resumen ejecutivo · 1 min 55 s
 
-<!-- ARRASTRA AQUÍ: videos/salida/04_erp_ia_es.mp4 · cursor en la línea vacía de abajo -->
-
+https://github.com/user-attachments/assets/4d4984d5-81ef-492c-bd6f-8236d4d3e6d1
 
 [Archivo del video](media/videos/erp_ia_es.mp4) · [English version](media/videos/erp_ia_en.mp4)
 
@@ -32,15 +30,13 @@ https://github.com/user-attachments/assets/e9548d8e-18b6-4b43-8718-f616206116d3
 
 ### 4. Una venta de punta a punta, validada en psql: lotes FIFO y kardex · 1 min 37 s
 
-<!-- ARRASTRA AQUÍ: videos/salida/05_facturacion_es.mp4 · cursor en la línea vacía de abajo -->
-
+https://github.com/user-attachments/assets/d4f8e15c-aaab-4245-9f91-19a830125a21
 
 [Archivo del video](media/videos/facturacion_es.mp4) · [English version](media/videos/facturacion_en.mp4)
 
 ### 5. Ingreso de mercadería con flete, validado en psql: costo por línea, lotes y kardex · 1 min 48 s
 
-<!-- ARRASTRA AQUÍ: videos/salida/06_ingreso_compra_es.mp4 · cursor en la línea vacía de abajo -->
-
+https://github.com/user-attachments/assets/af776306-d94b-48cb-9287-343772f2ea02
 
 [Archivo del video](media/videos/ingreso_compra_es.mp4) · [English version](media/videos/ingreso_compra_en.mp4)
 
@@ -149,70 +145,3 @@ El proveedor de IA se elige con un patrón *strategy*: Groq, Gemini, OpenRouter,
 ---
 
 **German Ernesto Loáisiga Medina** · Desarrollo web, bases de datos, IA y automatización · Managua, Nicaragua · [github.com/loaisigager](https://github.com/loaisigager)
-
-
-
-https://github.com/user-attachments/assets/0a3a0aae-525f-428f-ad11-04df5a99b11b
-
-
-
-https://github.com/user-attachments/assets/0186b908-59c5-46de-872f-691700970ac9
-
-
-
-https://github.com/user-attachments/assets/c59d63e5-3d91-4bef-ac11-16019faa26be
-
-
-
-https://github.com/user-attachments/assets/9c9616cb-07f0-4ae0-a854-12355f36f20a
-
-
-
-https://github.com/user-attachments/assets/af776306-d94b-48cb-9287-343772f2ea02
-
-
-
-https://github.com/user-attachments/assets/435f1a3a-a5b6-47cf-9fae-0692ff333d16
-
-
-
-https://github.com/user-attachments/assets/d4f8e15c-aaab-4245-9f91-19a830125a21
-
-
-
-https://github.com/user-attachments/assets/71326946-10bf-42db-84cd-d354cc571934
-
-
-
-https://github.com/user-attachments/assets/4d4984d5-81ef-492c-bd6f-8236d4d3e6d1
-
-
-
-https://github.com/user-attachments/assets/4b33fade-ecec-4561-ab2a-a3d01e632b17
-
-
-
-https://github.com/user-attachments/assets/dc5329d3-dc52-407c-9e04-d471bc98d9f8
-
-
-
-https://github.com/user-attachments/assets/98c68d7d-12e3-4588-991d-09417b2d61f5
-
-
-
-https://github.com/user-attachments/assets/7aad08b1-82e4-4d3e-aa58-c286aa578064
-
-
-
-https://github.com/user-attachments/assets/98e0814c-acfd-4e84-a802-ab58803224c5
-
-
-
-https://github.com/user-attachments/assets/63090e9f-7fc6-4789-8782-b3a06c870e16
-
-
-
-https://github.com/user-attachments/assets/d3564feb-c1d2-4220-a01a-839d665c7d1a
-
-
-
