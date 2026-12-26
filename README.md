@@ -14,31 +14,31 @@ Sistema hecho a medida para una carnicería y distribuidora de carnes en Nicarag
 
 https://github.com/user-attachments/assets/63090e9f-7fc6-4789-8782-b3a06c870e16
 
-[Archivo del video](media/videos/erp_recorrido_es.mp4) · [English version](media/videos/erp_recorrido_en.mp4)
+[Archivo del video](https://loaisigager.github.io/erp-pos-caso-de-estudio/media/videos/erp_recorrido_es.mp4) · [English version](https://loaisigager.github.io/erp-pos-caso-de-estudio/media/videos/erp_recorrido_en.mp4)
 
 ### 2. IA dentro del ERP: chat de SQL, tabla dinámica, copiloto y resumen ejecutivo · 1 min 55 s
 
 https://github.com/user-attachments/assets/4d4984d5-81ef-492c-bd6f-8236d4d3e6d1
 
-[Archivo del video](media/videos/erp_ia_es.mp4) · [English version](media/videos/erp_ia_en.mp4)
+[Archivo del video](https://loaisigager.github.io/erp-pos-caso-de-estudio/media/videos/erp_ia_es.mp4) · [English version](https://loaisigager.github.io/erp-pos-caso-de-estudio/media/videos/erp_ia_en.mp4)
 
 ### 3. La base de datos: modelo, decisiones de diseño y una consulta · 44 s
 
 https://github.com/user-attachments/assets/e9548d8e-18b6-4b43-8718-f616206116d3
 
-[Archivo del video](media/videos/base_de_datos_es.mp4) · [English version](media/videos/base_de_datos_en.mp4)
+[Archivo del video](https://loaisigager.github.io/erp-pos-caso-de-estudio/media/videos/base_de_datos_es.mp4) · [English version](https://loaisigager.github.io/erp-pos-caso-de-estudio/media/videos/base_de_datos_en.mp4)
 
 ### 4. Una venta de punta a punta, validada en psql: lotes FIFO y kardex · 1 min 37 s
 
 https://github.com/user-attachments/assets/d4f8e15c-aaab-4245-9f91-19a830125a21
 
-[Archivo del video](media/videos/facturacion_es.mp4) · [English version](media/videos/facturacion_en.mp4)
+[Archivo del video](https://loaisigager.github.io/erp-pos-caso-de-estudio/media/videos/facturacion_es.mp4) · [English version](https://loaisigager.github.io/erp-pos-caso-de-estudio/media/videos/facturacion_en.mp4)
 
 ### 5. Ingreso de mercadería con flete, validado en psql: costo por línea, lotes y kardex · 1 min 48 s
 
 https://github.com/user-attachments/assets/af776306-d94b-48cb-9287-343772f2ea02
 
-[Archivo del video](media/videos/ingreso_compra_es.mp4) · [English version](media/videos/ingreso_compra_en.mp4)
+[Archivo del video](https://loaisigager.github.io/erp-pos-caso-de-estudio/media/videos/ingreso_compra_es.mp4) · [English version](https://loaisigager.github.io/erp-pos-caso-de-estudio/media/videos/ingreso_compra_en.mp4)
 
 Los videos y las capturas muestran datos reales del negocio. Los nombres de los clientes están ocultos. La venta y la compra de los dos últimos videos se hicieron sobre una **copia** de la base, nunca sobre la de producción; la consola de psql muestra la salida real de las consultas.
 
